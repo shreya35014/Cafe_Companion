@@ -12,7 +12,9 @@ The interface uses a soft storybook cafe style inspired by gingham fabric and co
 | Shrija Thapa | 590032089 |
 | Atharva Aggarwal | 590040766 |
 
-##Project objective 
+## Project Objective
+
+To build a working digital artefact for a café and stress-test it to ensure that it functions correctly. Identify and fix errors in AI-generated output, analyse its limitations, and demonstrate critical thinking and problem-solving skills.
 
 ## Core Features
 
