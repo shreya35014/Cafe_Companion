@@ -7,8 +7,8 @@ The interface uses a soft storybook cafe style inspired by gingham fabric and co
 
 | Name | SAP ID |
 |------|--------|
-| Arya Raje | 950040723 |
-| Shreya Mishra | 950035014 |
+| Arya Raje | 590040723 |
+| Shreya Mishra | 590035014 |
 | Shrija Thapa | 590032089 |
 | Atharva Aggarwal | 590040766 |
 
