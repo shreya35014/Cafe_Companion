@@ -3,6 +3,16 @@
 Cafe Companion is a cute, interactive cafe analytics and forecasting dashboard for small cafe owners. It turns everyday sales data into understandable business metrics, visual trends, forecasts, simulations, and friendly AI-ready insights without making the owner feel like they are using complicated accounting software.
 
 The interface uses a soft storybook cafe style inspired by gingham fabric and cozy bakery illustrations: warm cream, dusty blush pink, light latte brown, butter yellow, rounded cards, soft shadows, and Beanie — a small brown bear cafe assistant with rosy cheeks.
+## 👥 Team Members
+
+| Name | SAP ID |
+|------|--------|
+| Arya Raje | 950040723 |
+| Shreya Mishra | 950035014 |
+| Shrija Thapa | 590032089 |
+| Atharva Aggarwal | 590040766 |
+
+##Project objective 
 
 ## Core Features
 
